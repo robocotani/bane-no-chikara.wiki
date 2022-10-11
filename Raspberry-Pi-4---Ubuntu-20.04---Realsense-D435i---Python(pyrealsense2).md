@@ -33,7 +33,7 @@
   sudo netplan apply
   以後sshによる接続可
 6. guiインストール
-$ git clone https://github.com/IntelRealSense/librealsense.git
+`$ git clone https://github.com/IntelRealSense/librealsense.git`
 $ cd librealsense/
 $ sudo apt install -y git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev
 $ sudo apt install -y libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev
@@ -43,3 +43,20 @@ $ ./scripts/patch-realsense-ubuntu-lts.sh
 $ mkdir build && cd build
 $ cmake ../
 $ sudo make clean && make && sudo make install
+GUIターミナルで実行
+$ realsense-viewer
+#### OpenCVインストール
+環境準備
+$ sudo apt update
+$ sudo apt upgrade
+関連ライブラリインストール
+$ sudo apt install libavutil56 libcairo-gobject2 libgtk-3-0  libpango-1.0-0 libavcodec58 libcairo2 libswscale5 libtiff5 libatk1.0-0 libavformat58 libgdk-pixbuf2.0-0 libpangocairo-1.0-0 libwebp6
+$ sudo apt install python3-pip
+$ sudo pip install --upgrade pip
+OpenCVインストール
+sudo pip3 install opencv-python
+インストール確認
+python3
+
+ >>> import cv2
+>>> cv2.__version__
