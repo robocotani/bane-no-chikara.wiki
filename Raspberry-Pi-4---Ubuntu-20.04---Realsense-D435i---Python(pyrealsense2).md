@@ -60,3 +60,19 @@ python3
 
  >>> import cv2
 >>> cv2.__version__
+
+8. pyrealsense2 インストール
+$ cd ~/librealsense/build
+$ cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
+$ make -j1
+$ export PYTHONPATH=$PYTHONPATH:/usr/local/lib
+
+9. サンプルプログラムの実行
+プログラムの編集
+/librealsense/wrappers/python/examples/opencv_viewer_example.py 
+8行目
+import pyrealsense2 as rs
+を
+import pyrealsense2.pyrealsense2 as rs
+に
+$ python3 ~/librealsense/wrappers/python/examples/opencv_viewer_example.py 
