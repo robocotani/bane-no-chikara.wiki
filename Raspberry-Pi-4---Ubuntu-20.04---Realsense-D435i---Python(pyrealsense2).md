@@ -10,3 +10,36 @@
 -Raspberry Pi imager
   -os → Other general-purpose OS →　Ubuntu → Ubuntu Server 20.04.5 LTS(64-bit)
   -ストレージ → SDカードを指定
+1. Raspberry PiにSDカードを刺し、
+  * キーボード
+  * HDMIケーブル (HDMI1)
+  * LANケーブル
+  * 電源ケーブル  
+　の順に接続し、起動する
+2. エンターキーを押し、ログイン
+　ubuntu login: ubuntu
+  password: ubuntu
+3. パスワードの変更
+  Current password: ubuntu
+  New password: "新しいパスワード"
+　Retype new passwrd: "もう一度新しいパスワード"
+4. キーボードレイアウト変更
+  user@ubuntu:~$ sudo dpkg-reconfigure keyboard-configuration
+  Generic 105-key PC (intl.)　→　Japanese → Japanese → The default for the keyboard layout → No compose key
+　user@ubuntu:~$ sudo reboot
+5. ネットワーク設定
+　sudo /etc/netplan/99_config.yaml
+　以下の内容を入力
+  sudo netplan apply
+  以後sshによる接続可
+6. guiインストール
+$ git clone https://github.com/IntelRealSense/librealsense.git
+$ cd librealsense/
+$ sudo apt install -y git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev
+$ sudo apt install -y libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev
+$ sudo apt install -y cmake
+$ ./scripts/setup_udev_rules.sh
+$ ./scripts/patch-realsense-ubuntu-lts.sh
+$ mkdir build && cd build
+$ cmake ../
+$ sudo make clean && make && sudo make install
