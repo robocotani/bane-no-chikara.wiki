@@ -6,7 +6,7 @@
 * Ubuntu 20.04.5
 * Raspberry Pi imager v1.7.2
 
-### Ubuntuインストール
+### Ubuntuインストール 初期設定
 -Raspberry Pi imager
   -os → Other general-purpose OS →　Ubuntu → Ubuntu Server 20.04.5 LTS(64-bit)
   -ストレージ → SDカードを指定
@@ -32,19 +32,23 @@
 　以下の内容を入力
   sudo netplan apply
   以後sshによる接続可
-6. guiインストール
-`$ git clone https://github.com/IntelRealSense/librealsense.git`
-$ cd librealsense/
-$ sudo apt install -y git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev
-$ sudo apt install -y libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev
-$ sudo apt install -y cmake
-$ ./scripts/setup_udev_rules.sh
-$ ./scripts/patch-realsense-ubuntu-lts.sh
-$ mkdir build && cd build
-$ cmake ../
-$ sudo make clean && make && sudo make install
+6. guiインストール  
+`$ git clone https://github.com/IntelRealSense/librealsense.git`  
+再起動
+`$ sudo reboot`
+
+### Realsense セットアップ
+`$ cd librealsense/  `
+`$ sudo apt install -y git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev  `
+`$ sudo apt install -y libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev  `
+`$ sudo apt install -y cmake  `
+`$ ./scripts/setup_udev_rules.sh  `
+`$ ./scripts/patch-realsense-ubuntu-lts.sh  `
+`$ mkdir build && cd build  `
+`$ cmake ../  `
+`$ sudo make clean && make && sudo make install`
 GUIターミナルで実行
-$ realsense-viewer
+`$ realsense-viewer`
 #### OpenCVインストール
 環境準備
 $ sudo apt update
@@ -61,10 +65,10 @@ python3
  >>> import cv2
 >>> cv2.__version__
 
-8. pyrealsense2 インストール
-$ cd ~/librealsense/build
-$ cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
-$ make -j1
+8. pyrealsense2 インストール  
+`$ cd ~/librealsense/build`  
+`$ cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)`  
+`$ make -j1`  
 `$ export PYTHONPATH=$PYTHONPATH:/usr/local/lib`
 
 9. サンプルプログラムの実行
