@@ -65,7 +65,7 @@ python3
 $ cd ~/librealsense/build
 $ cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
 $ make -j1
-$ export PYTHONPATH=$PYTHONPATH:/usr/local/lib
+`$ export PYTHONPATH=$PYTHONPATH:/usr/local/lib`
 
 9. サンプルプログラムの実行
 プログラムの編集
@@ -75,4 +75,4 @@ import pyrealsense2 as rs
 を
 import pyrealsense2.pyrealsense2 as rs
 に
-$ python3 ~/librealsense/wrappers/python/examples/opencv_viewer_example.py 
+`$ python3 ~/librealsense/wrappers/python/examples/opencv_viewer_example.py`
