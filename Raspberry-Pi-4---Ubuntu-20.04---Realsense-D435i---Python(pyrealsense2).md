@@ -121,6 +121,8 @@ $ python3
 
 >>> import cv2
 >>> cv2.__version__
+
+>>> exit() #python3終了
 ```
 OpenCVのバージョンが表示されることを確認
 
@@ -134,13 +136,34 @@ $ export PYTHONPATH=$PYTHONPATH:/usr/local/lib
 
 ## サンプルプログラムの実行
 #### プログラムの編集
-/librealsense/wrappers/python/examples/opencv_viewer_example.py 
+```
+$ nano /librealsense/wrappers/python/examples/opencv_viewer_example.py 
+```
 8行目
-import pyrealsense2 as rs
-を
-import pyrealsense2.pyrealsense2 as rs
-に　　
+```
+変更前： import pyrealsense2 as rs
+変更後： import pyrealsense2.pyrealsense2 as rs
+```
+
 #### サンプルプログラム実行
 ```
 $ python3 ~/librealsense/wrappers/python/examples/opencv_viewer_example.py
 ```
+
+### 参考文献
+* Raspberry Pi 4にUbuntu ROS Realsenseセットアップ  
+  [[https://zenn.dev/karaage0703/articles/808d3922a1671b]]
+* Raspberry PiにUbuntu 20.04をインストール  
+  [[https://zenn.dev/karaage0703/articles/d99d874ff750d8]]
+* Ubuntuキーボードレイアウト変更  
+  [[https://geek-memo.com/ubukey/]]
+* Ubuntu 20.04 LTSで固定IPアドレスの設定 - Qiita  
+  [[https://qiita.com/zen3/items/757f96cbe522a9ad397d]]
+* Ubuntuにpip/pip3をインストールする – Pythonプログラミング物語  
+  [[https://pcl.solima.net/pyblog/archives/57]]
+* 【Raspberry Pi】opencvをインストールする方法  
+  [[https://raku-tech.com/rasberrypi/opencv-install/]]
+* librealsense/installation_raspbian.md at master · IntelRealSense/librealsense  
+  [[https://github.com/IntelRealSense/librealsense/blob/master/doc/installation_raspbian.md]]
+* #EP7 Intel RealSense D435 With Raspberry pi 4 (Python3.7.3) - YouTube  
+  [[https://www.youtube.com/watch?v=8UUkDBBURZo]]
