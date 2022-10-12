@@ -84,6 +84,7 @@ $ sudo reboot
 
 ## Realsense セットアップ
 ```
+git clone https://github.com/IntelRealSense/librealsense.git
 $ cd librealsense/  
 $ sudo apt install -y git libssl-dev libusb-1.0-0-dev pkg-config libgtk-3-dev  
 $ sudo apt install -y libglfw3-dev libgl1-mesa-dev libglu1-mesa-dev  
