@@ -8,10 +8,10 @@ pyrealsense2ライブラリを使用したサンプルプログラムの実行�
 * Raspberry Pi imager v1.7.2
 
 ## Ubuntuインストール 初期設定
--Raspberry Pi imager
-  -os → Other general-purpose OS →　Ubuntu → Ubuntu Server 20.04.5 LTS(64-bit)
-  -ストレージ → SDカードを指定
-1. 起動  
+### Raspberry Pi imager
+os → Other general-purpose OS →　Ubuntu → Ubuntu Server 20.04.5 LTS(64-bit)  
+ストレージ → SDカードを指定
+### 起動  
 Raspberry PiにSDカードを刺し、
   * キーボード
   * HDMIケーブル (HDMI1)
