@@ -1,3 +1,1 @@
-Welcome to the bane-no-chikara wiki!
-
-aiueo
+## ロボコンやまなし2022 自律型ゴルフロボット競技　出場予定ロボット「バネノチカラ」
