@@ -72,7 +72,7 @@ network:
 $ sudo netplan apply
 ```
 以後sshによる接続可
-#### guiインストール  
+#### GUIインストール  
 ```
 $ sudo apt update
 $ sudo apt install -y ubuntu-desktop
@@ -95,7 +95,7 @@ $ mkdir build && cd build
 $ cmake ../  
 $ sudo make clean && make && sudo make install
 ```
-GUIターミナルで実行  
+GUI上ターミナルで実行  
 ```
 $ realsense-viewer
 ```
